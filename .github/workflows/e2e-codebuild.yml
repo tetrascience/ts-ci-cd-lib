@@ -149,7 +149,7 @@ env:
     predev8=581141123528
     dev=706717599419
     preuat=555180171822
-    uat=753968983172
+    uat=053961964550
 
 jobs:
   check-changes:
@@ -372,7 +372,6 @@ jobs:
 
           declare -A REGIONS=(
             [preuat]=us-west-2
-            [uat]=us-west-2
           )
 
           # CloudFormation Environment value used in IAM role names. Must match the
